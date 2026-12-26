@@ -1,0 +1,51 @@
+product_id,product_name,category,unit_price
+1,Electronics_Item_1,Electronics,666.66
+2,Home & Kitchen_Item_2,Home & Kitchen,3898.91
+3,Fashion_Item_3,Fashion,11125.13
+4,Fitness_Item_4,Fitness,1577.0
+5,Beauty_Item_5,Beauty,766.21
+6,Electronics_Item_6,Electronics,3512.98
+7,Fitness_Item_7,Fitness,9148.68
+8,Fitness_Item_8,Fitness,3221.91
+9,Fitness_Item_9,Fitness,6465.94
+10,Beauty_Item_10,Beauty,8961.21
+11,Electronics_Item_11,Electronics,11453.47
+12,Fashion_Item_12,Fashion,10561.65
+13,Home & Kitchen_Item_13,Home & Kitchen,4383.71
+14,Fashion_Item_14,Fashion,14370.03
+15,Home & Kitchen_Item_15,Home & Kitchen,1801.49
+16,Beauty_Item_16,Beauty,1720.73
+17,Home & Kitchen_Item_17,Home & Kitchen,9173.77
+18,Electronics_Item_18,Electronics,11026.06
+19,Fitness_Item_19,Fitness,2133.94
+20,Beauty_Item_20,Beauty,1457.36
+21,Home & Kitchen_Item_21,Home & Kitchen,12491.25
+22,Fitness_Item_22,Fitness,13315.14
+23,Home & Kitchen_Item_23,Home & Kitchen,8786.08
+24,Electronics_Item_24,Electronics,972.62
+25,Fashion_Item_25,Fashion,11663.1
+26,Electronics_Item_26,Electronics,12872.17
+27,Electronics_Item_27,Electronics,5886.86
+28,Beauty_Item_28,Beauty,9643.56
+29,Home & Kitchen_Item_29,Home & Kitchen,2690.02
+30,Home & Kitchen_Item_30,Home & Kitchen,3378.75
+31,Home & Kitchen_Item_31,Home & Kitchen,10615.76
+32,Electronics_Item_32,Electronics,9253.23
+33,Fashion_Item_33,Fashion,8150.86
+34,Fashion_Item_34,Fashion,2701.02
+35,Beauty_Item_35,Beauty,4267.23
+36,Fitness_Item_36,Fitness,3527.34
+37,Home & Kitchen_Item_37,Home & Kitchen,12688.92
+38,Electronics_Item_38,Electronics,3666.01
+39,Electronics_Item_39,Electronics,12133.17
+40,Beauty_Item_40,Beauty,4234.79
+41,Fashion_Item_41,Fashion,13722.1
+42,Fitness_Item_42,Fitness,13181.6
+43,Home & Kitchen_Item_43,Home & Kitchen,3424.61
+44,Beauty_Item_44,Beauty,6114.79
+45,Beauty_Item_45,Beauty,2399.21
+46,Fashion_Item_46,Fashion,3924.42
+47,Fitness_Item_47,Fitness,8221.97
+48,Fitness_Item_48,Fitness,6596.98
+49,Fitness_Item_49,Fitness,6170.19
+50,Fashion_Item_50,Fashion,14959.69
